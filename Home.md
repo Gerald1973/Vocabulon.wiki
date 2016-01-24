@@ -3,7 +3,6 @@
 Vocabulon is a program to help you or your kids to learn other language. This program is
 configurable in his data files by setting the source language and the destination 
 language.
-
 ## 2. Setup
 	### 2.1. Download the program espak from http://espeak.sourceforge.net/download.html
 		#### 2.1.1 If you don't want to reconfigure the program, install it in 
