@@ -1,12 +1,12 @@
 # This file contains some useful informations to setup vocabulon.
-##1. Introduction
+## 1. Introduction
 Vocabulon is a program to help you or your kids to learn other language. This program is
 configurable in his data files by setting the source language and the destination 
 language.
 
-##2. Setup
-	###2.1. Download the program espak from http://espeak.sourceforge.net/download.html
-		####2.1.1 If you don't want to reconfigure the program, install it in 
+## 2. Setup
+	### 2.1. Download the program espak from http://espeak.sourceforge.net/download.html
+		#### 2.1.1 If you don't want to reconfigure the program, install it in 
 			C:\\Program Files (x86)\\eSpeak\\command_line\\espeak.exe
 			else, if you installed this program in other directory, CHANGE the file 
 			vocabulon.properties by setting the following keys : pathespeak
@@ -18,16 +18,16 @@ language.
 			
 			I didn't test it under linux, but usually it has work too, because espeak is
 			developed for Windows and Linux.
-	###2.2 Unzip the file Vocabulon-0.0.1.zip where you want.  As this program is small, I suggest
+	### 2.2 Unzip the file Vocabulon-0.0.1.zip where you want.  As this program is small, I suggest
 		you to extract it directly on your desktop.
 	   
-	###2.3 Run it, to run this program mostly users will have two choices:
+	### 2.3 Run it, to run this program mostly users will have two choices:
 		####2.3.1 By command line:
 			  java -jar Vocabulon-0.0.1
 			  or by running the included runme.cmd (dbl click on it and it's done)
 		####2.3.2 Directly by double click on it, if you installed your JVM from Oracle (most common choice)
 
-##3. Data file description.
+## 3. Data file description.
 	The data file, Vocabulon doesn't take care about the data file extension, but it use his own and 
 	very simple structure.
 	
