@@ -1,4 +1,4 @@
-# This file contains some useful informations to setup vocabulon.
+# This Wiki contains some useful informations to setup vocabulon.
 ## 1. Introduction
 Vocabulon is a program to help you or your kids to learn other language. This program is
 configurable in his data files by setting the source language and the destination 
